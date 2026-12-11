@@ -1,0 +1,118 @@
+body
+{
+    background-color: antiquewhite;
+    padding: 100px;
+    padding-top: 30px;
+}
+
+
+form
+{
+    background-color: azure;
+    padding: 30px;
+    width: 1200px;
+}
+
+.cabecera{
+
+    height: 80px;
+}
+
+.cabecera h1
+{
+    float: left;
+    margin: 0;
+    margin-top: 10px;
+}
+
+.clase
+{
+   
+    float: right;
+    margin-top: 10px;
+    
+}
+
+.clase input
+{
+    padding: 8px;
+    width: 100px;
+    border: 1px solid black;
+
+}
+
+.clase label
+{
+
+    display:block;
+    margin-bottom: 10px;
+}
+
+table
+{
+    width: 100%;
+}
+
+th
+{
+    text-align: left;
+    background-color: rgb(56, 225, 168);
+}
+
+th,td
+{
+    padding: 5px;
+}
+
+.recreo td, .recreo th{
+
+    background-color: rgb(56, 225, 168);
+    text-align: center;
+    padding: 20px;
+}
+
+.horario
+{
+    background-color: aquamarine;
+    padding: 20px;
+}
+
+.horario select
+{
+    display: block;
+    margin-bottom: 7px;
+    width: 135px;
+    border: none;
+    padding: 8px;
+    margin-top: 7px;
+    
+}
+
+
+.botones
+{
+    text-align: right;
+    margin-top: 20px;
+}
+
+.boton{
+
+    padding: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 10px;
+    
+   
+}
+
+.Guardar{
+    background-color: rgb(96, 179, 238);
+    border: none;
+}
+
+.Cancelar
+{
+    background-color: rgb(244, 78, 78);
+    color: black;
+}
